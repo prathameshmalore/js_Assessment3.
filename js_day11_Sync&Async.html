@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <pre>
+
+    <h1>synchronous execution</h1>
+
+     -line by line execution of our program 
+     -js by default executes synchronousley
+     -function executes one by one and one function wait for another function execution
+     -function are executes in sequence they are called
+      not in the sequence they are
+
+    </pre>
+
+    <script>
+
+        // 1.
+
+        function A(){
+            console.log("Hello A")
+        }
+        function B(){
+            console.log("Hello B")
+        }
+        B()
+        A()
+        
+        // 2.
+
+        function A(){
+            console.log("Hello A")
+            B()
+        }
+        function B(){
+            console.log("Hello B")
+        }
+        A()
+
+    </script>
+    
+</body>
+</html>

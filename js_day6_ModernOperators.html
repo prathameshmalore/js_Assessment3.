@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Operators</title>
+</head>
+<body>
+
+    <h1>Modern Operator</h1>
+    <hr>
+
+    <pre>
+        8. 'Type of operator'
+        9. Concatenation Operator
+        10. Ternary Operator
+        11. nullish coalshing operator
+        12. exponential operator
+        <hr>  
+    </pre>
+
+    <script>
+
+        //  8. 'Type of operator'
+        // Use to check data type of any specific variable
+
+        console.log(typeof null)
+        console.log(typeof [])
+        console.log(typeof undefined)
+        console.log(typeof " ")
+        console.log(typeof typeof 10)
+        // ......typeof typeof will always show "string"
+
+        
+        // 9. Concatenation Operator
+        // + (Add means concatenation)
+        // In js used to perform Add and concatention (merge the string)
+
+        let name="pratik"
+        let skill='developer'
+
+        console.log(name)
+        console.log(skill)
+
+        document.write("your name is " +name + " your skill is " +skill)
+        document.write("<hr>")
+
+        console.log(10+20)
+        console.log(300+"20")
+
+        console.log("300"+"abc")
+        console.log(100*10)
+        console.log(100*"10")
+        console.log("100"/"10")
+        console.log(100*"abc")  //....NAN
+
+        // NAN____Not a Number
+
+        console.log(typeof NAN)   //...Number
+
+        // NAN always returns Unique value
+
+        console.log(NAN==NAN)
+        console.log(NAN===NAN)
+
+        // 10. Ternary Operator - "? / :"
+        // Alternative to if else
+        condition ? "If True" : "If false"
+
+        let age =30
+        if (age >= 18){
+            alert(" congrats Your age is " +age)
+        }
+        else{alert (" sorry Your age is " +age)
+
+        }
+
+
+        let Age =30
+        let result = Age >= 18 ? "Congrats": "sorry"
+        alert(result)
+
+
+        //   11. nullish coalshing operator - ?
+        // nullish -null or undefined
+        // return 1st argument value if npt nullish
+        // otherwise 2nd argument value
+
+        let adhar ="1234567"
+        let pan ="abc132E"
+
+        console.log(adhar??pan)
+
+
+        let Adhar = " "   //always in nullish empty string result  shows empty space at browser
+        let Pan = "Abc1324E"
+        
+        console.log( Adhar ?? Pan)
+
+
+        // 12. exponential operator - **
+        // return power
+
+        console.log(3**2)
+        console.log(3**3)
+
+    </script>
+    
+</body>
+</html>

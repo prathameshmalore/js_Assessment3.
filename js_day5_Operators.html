@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operators</title>
+</head>
+<body>
+
+    <h1>Types of Operators</h1>
+    <hr>
+
+    <pre>
+
+    1.Arithmetic Operators- +,-,/,%,*
+
+    2.Increment and Decrement Operators- ++,--
+
+    3.Assignment Operators- =,-=,+=,/=,%=,*=
+
+    4.Equality operator- ==,===
+
+    5.Comparison (Relational) Operators- <, > , < = , > = ,! =
+
+    6.Logical Operators- && , || , ! - condition Reading
+
+    7.Bitwise operators- (bitwise OR),(Bitwise XOR), (Bitwise AND)
+
+    </pre>
+
+    <script>
+
+        // 1.Arithmetic Operators- +, -, /, %, *
+
+        let a=10;
+        let b= 40;
+
+        console.log(a+b);
+        console.log(a-b);
+        console.log(a/b);
+        console.log(a%b);
+        console.log(a*b);
+
+        console.log(a+b*a);
+        console.log(a+b/5);
+
+        // by BODMAS Rule 
+        // B-Bracket
+        // O-Order of (power ,roots,nad exponent like\ (x2)etc.)
+        // D-Division
+        // M- Multiplication
+        // A- Addition 
+        // S- subtraction 
+
+
+
+
+        //  2.Increment and Decrement Operators- ++,--
+            // (++)---Increases by 1/post 
+            // (--)---Decreases by 1/pre
+
+
+        let x=20
+        x++;
+        console.log(x)
+        
+        let y= 100
+        y++;
+        --y;
+        console.log(y)
+
+        let p=20;
+        p++;
+        console.log(++p)
+        p--;
+        console.log(p++)
+        console.log(--p)
+
+        let q=20
+        let r=q++
+        let s=q
+        console.log(q)
+        console.log(r)
+        console.log(s)
+
+
+
+        // 3.Assignment Operators- =,-=,+=,/=,%=,*=
+
+        let number1=200
+        let number2=number1
+        console.log(number1)
+        console.log(number2)
+
+        // += - it means 
+        // a+=b means a=a+b
+        // a*=b means a=a*b
+
+        console.log(number1 += number2)
+        console.log(number1 -= number2)
+
+
+
+
+
+        //  4.Equality operator- ==,===
+
+         let A=100;
+         let B=10;
+
+        console.log(A==B);
+
+        let X=20;
+        let Y=20;
+
+        console.log(X==Y);
+        // (==)  check only value not data type ie. loose equality
+        // (===)  check value with their data types ie.strict
+
+        let P=300
+        let R="300"
+
+        console.log(typeof P)
+        console.log(typeof R)
+        console.log(P==R)
+        console.log(P===R)
+
+
+
+
+        // 5.Comparison (Relational) Operators- < > , < = , > = ,! =
+
+        // to compare the value
+
+        let no1=20;
+        let no2=40;
+
+        console.log(no1 > no2);
+        console.log(no1 <= no2);
+        
+
+
+        // 6.Logical Operators- && , || , ! - condition Reading
+
+        // 1. logical AND(&&) - all condition must be true
+
+        console.log(20<=20 && 10>300);
+        console.log(10<=20 && 200);
+
+
+        // 2. logical OR(||)-1 condition must be true 
+
+        console.log(20<=20 || 200 <=100);
+
+        // 3.  logical Not - Reverse the input
+        // (when switch is on light turns off)
+
+        console.log(!true);
+        console.log(!false);
+
+
+
+        // 7.Bitwise operators- (bitwise OR),(Bitwise XOR), (Bitwise AND)
+        // it is indicate by ( & / | / ^ / ~)
+
+        console.log(5 & 2);
+
+        // find binary code of 5 and 2 
+        // by   8   4   2   1   ---rule
+
+            // 5=  0   1   0   1
+            // 2=  0   0   1   0
+            // ____________________
+                // 0   0   0   0
+
+
+        console.log(8 & 10);
+        
+            // 8=  1  0   0  0
+            // 10= 1  0   1  0
+            // _________________
+                // 1  0   0  0   
+
+    </script>
+    
+</body>
+</html>

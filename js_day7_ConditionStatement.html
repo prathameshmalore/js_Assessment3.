@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Condition Statement</title>
+</head>
+<body>
+
+    <h1>Control statement </h1>
+    <hr>
+    <pre>
+
+        conditional statement-It behave according to the conditions
+
+            if
+            if else
+            switch
+            Ternary operator
+
+<hr>
+        looping statement- it exceute a same condition multiples time unit it becomes false ie. looping /iterate
+            While
+            Do-While
+            For
+            
+
+            In Arry / Object 
+            forin
+            forof
+            forEach
+            Map
+            <hr>
+    </pre>
+
+    <script>
+        document.write("<h1>Statement</h1>")
+
+        // if - It check only one condition at a same time
+        // if else- It check 2 condition at a same time
+        // ifelse ifelse - It isused to check 2 or more condition at a time
+        // switch - Similar like ifelse ifelse 
+
+        if(!false){
+            alert("Hello Welcome To If")
+        }
+
+        let name ="prathamesh"
+        if (name){
+            alert ("Hello Brother")
+        }
+
+        let age =20;
+        if(age>=18){
+            alert("Hello You are eligible for dl...")
+        }
+        if (age<=18){
+            alert ("Not eligible")
+        }
+
+
+        // Take input from Users
+        // 1-input tag in HTML
+        // 2-Built in function in Js-prompt()dialog box
+
+        // prompt("message","Default value (optional)")
+        // eg.
+
+        let Age = prompt("Enter your age....")
+
+
+        // Type Casting 
+        // manually converts one data type into another one 
+        // eg. string into number 
+            // number  into string
+
+        // 3 Ways 
+        // +
+        // Number()
+        // parseInt( )   
+
+        let no1 =+prompt("Enter number 1");
+        console.log(typeof no1)
+
+        let no2 =Number(prompt("Enter number 2"));
+        console.log(typeof no2)
+
+        alert (`Addition of ${no1} + ${no2}=${no1 + no2}`)
+
+
+
+        // IF - statement
+
+        let shopping_Amt =+prompt("Enter your shopping Amount...");
+        let disc = 0;
+
+        if( shopping_Amt >= 10000){
+            disc = 20;
+
+            let  shopping_Amt =shopping_Amt + disc /100
+            document.write(`<h1> You Got ${disc}% discount and your discount amount is ${disc_Amt}</h1>`)
+
+            let netTotal = shopping_Amt - disc_Amt
+            document.write(` <h2> Your net total is <mark> ${netTotal} </mark></h2>`)
+        }
+
+
+        // if else - statement
+        // it checks 2 condition at a time
+
+        let AGE = +prompt("enter your age...")
+        if (age >=18){
+            alert("Hello your are eligible ")
+        }
+        else{
+            alert ("sorry")
+        }
+
+
+        // check given no is even or odd
+
+        let no = +prompt("Enter A Number to check even or odd...")
+
+        if (no%2== 0) {
+
+        alert(`Even No ${no}`)
+        }
+        else {
+
+        alert(`Odd No ${no}`)
+        
+        }
+
+        // to check weather student is pass or fail
+
+        let s1 = +prompt("Enter Score 1...")
+        
+        let s2 = +prompt("Enter Score 2...")
+        
+        let s3 = +prompt("Enter Score 3...")
+        
+        let s4 = +prompt("Enter Score 4...")
+        
+        let s5 = +prompt("Enter Score 5...")
+        
+        let s6 = prompt("Enter Score 6...")
+        if(s1>=35 && s2>=35 && s3>=35 && s4>=35 && s5>=35 && s6>=35) {
+        alert("You are pass")
+        }
+        else{
+            alert("Faild")
+        }
+
+
+
+
+        // take 3 no from user and find bigger no
+
+        let No1 = +prompt("Enter Number 1");
+        let No2 = +prompt("Enter Number 2")  
+        let No3 = +prompt("Enter Number 3")
+
+        if (no1 >= no2 && no1 >= no3) {
+            alert(`${nol} Is Bigger no`)
+
+        }
+        else if(no2>=No1 && no2>=no3)
+        {
+
+            alert(`${No2} is bigger no`)
+        }
+        else
+        {
+            alert(`${No3} is a bigger no`)
+        }
+
+
+
+        // switch - statement 
+        // - use to check multiple condition at a same time 
+        // or use to check multiple cases at a same time
+        // - alternative to if else if else
+
+        // Syntax
+        // switch(data)
+        // {
+        //     case "1" :
+
+        //     case "2" :
+
+        //     case "3" :
+
+        //     case "4" :
+
+        //     case "5" :
+
+        //     case "6" :
+
+        //     default :
+
+        // }
+
+
+        let month_no=+prompt("Enter Month No...")
+
+        switch(month_no){
+
+        case 1:
+            alert("January Month");
+        break;
+    
+        case 2:
+            alert('Feb Month')
+        break;
+    
+        case 12:
+            alert('Dec Month')
+        break;
+    
+        default:
+    
+        alert("Invalid Month no")
+        
+        }
+
+
+        let no4 = + promt ("enter no1")
+        let no5 = + promt ("enter no1")
+        let operator = prompt("choose what to perform - +, -, /, *, %, ")
+
+        switch (operator) {
+            case '+':
+                alert(` sum of ${no4}+${no5} =. ${no4 + no5}`);
+                break;
+            
+             case '-':
+                alert(` sum of ${no4}-${no5} =. ${no4 - no5}`);
+                break;
+                
+             case '*':
+                alert(` sum of ${no4}*${no5} =. ${no4 * no5}`);
+                break;
+                
+             case '%':
+                alert(` sum of ${no4}%${no5} =. ${no4 % no5}`);
+                break;    
+
+             case '/':
+                alert(` sum of ${no4}/${no5} =. ${no4 / no5}`);
+                break; 
+                
+            default :alert("pls choose valid operation")  
+
+        }
+
+    </script>
+
+</body>
+</html>

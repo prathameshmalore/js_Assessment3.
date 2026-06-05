@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+     <!-- variable -->
+
+    <h1>KEY VARIABLE-CONST</h1>
+    <hr>
+    <h1>const-Es6 Feature=MODERN JS(2015)</h1>
+    <hr>
+
+    <script>
+
+         // 1 used to declared variable
+
+        const name="Prathamesh"
+        alert(name)
+
+         // 2 we can not declared variable  without initilization
+        //  "const" decleration must be initilized javascript
+
+        let empRole="full stack"
+        // empRole="Full Stack"
+        console.log(empRole)
+
+       // 3 we can not redeclared same varianble
+
+       const age=20;
+       //  const age=24;
+       console.log(age)
+
+
+        // 4 we can not update Value
+
+        const empAddress="Mangaon"
+        // empAddress="pune"
+        console.log(empAddress)
+
+        // 5 scope- block scope
+
+         const x=200
+        console.log (x)
+        if (true){
+            const x=400
+            console.log(x)
+        }
+        console.log(x)
+
+        // output-200/400/200
+
+         // function scope
+
+        const y=300
+        console.log(y)
+
+        function A() {
+            const y=400
+        console.log(y)
+    }    
+    A()
+
+    console.log(y)
+
+    // output-300/400/300
+
+    </script>
+    
+</body>
+</html>

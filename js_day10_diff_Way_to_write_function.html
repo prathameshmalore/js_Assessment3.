@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Different ways to write function</h1>
+    <hr>
+    1.Normal Function <br>
+     
+    2. Anonymous Function <br>
+    3. variable expression function <br>
+    4. Arrow /Fat /Lambda Function <br>
+
+    #Additional types <br>
+    -callback Function <br>
+    -IIFE(self invoking function) <br>
+
+    <script>
+        //Normal function
+
+        function demo (a,b)
+        {
+            console.log("hello Normal Function")
+        }
+        demo()
+
+   
+        //variable expression function
+        // -function stored in a variable
+        //Treat variable as a function
+
+        const demo2 =function demo()
+        {
+            console.log("hello variable expression function")
+        }
+        demo2()
+
+
+        //Anonymous Function
+        //-no name to function
+        //-treat variable as a function
+
+        const Demo3 = function()
+        {
+            console.log("hello anonymous function")
+
+        }
+        demo3()
+
+
+        //fat arrow function
+
+        // -Modern js-es6
+        // -most efficient way to write function 
+        //-easy to read and write 
+
+        const demo4 =()=> {
+            console.log("Hello arrow function")
+
+        }
+        demo4()
+
+
+        //we can write in single line 
+
+        const sum = (a,b) => console.log(a+b)
+        sum = (100,200)
+
+        // {}- Must be for multi line function or when we return something
+
+        //no need to pass ( ) when you have single parameters
+
+        const demo5 = name => console.log(name)
+        demo5("Prathamesh")
+
+
+    </script>
+    
+</body>
+</html>

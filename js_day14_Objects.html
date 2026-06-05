@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Objects in JS</h1>
+    <hr>
+    <h4>Everything in a js is an object</h4>
+
+    <pre>
+        - User defime data type / NPDT 
+        - Use to store large amount of data in a key value pair
+        - Is a Entity having special type of methods and properties
+
+        - PDT are Mutable or immutable -//immutable
+        - mutableand immutiable means  it change or not..
+
+           let no=10   ....memory location is not same
+           no=30        ...whenever we will update this we will get other memory location thats why it is immutable
+           console.log(no)
+
+
+    </pre>
+
+    <script>
+
+        const obj={
+            id:1,
+            name:["HTML","CSS","React js","js","Tailwind"],
+            isEligible:true,
+            role:null,
+            details:{
+                address:"pune",
+                adhar:6473698346,
+            }
+
+
+        }
+        console.log(obj)
+        console.log(typeof obj)
+
+        //Assessed Data
+        //Array - Accessed Via Number indexing 0,1,2,3,4[0]
+        //object - Assessed via named indexing using.dot
+
+
+        console.log(obj.name)
+        //OR
+        console.log(obj['name'])
+
+        const emp ={
+            
+                 "id": 101,
+                 "name": "Prathamesh Malore",
+                 "age": 22,
+                 "designation": "Full Stack Developer",
+                 "salary": 500000,
+                 "email": "prathamesh@example.com",
+                 "phone": "9876543210",
+                 "department": "Development",
+                 "location": "Pune",
+                 "isActive": true
+            }
+
+            console.log(emp.name)
+        
+    </script>
+
+    <h1>Ways to create object</h1>
+    <hr>
+
+    <script>
+
+        // 1. literal Way   ----Common Used
+
+        const user ={
+            // Key values
+            userId:1234,
+            userName:"prathamesh",
+            userEmail:"prathamesh@gmail.com",
+            userrole:"developer"
+
+        }
+        console.log(user)
+
+        // 2. creating Instance of an object using new keyword
+
+        // const user2= object
+        // user2.userId=1234567890;
+        // user2.userAddress="pune"
+        // user2.userJoiningDate= '2026-01-01'
+        
+
+        // console.log(user2)
+
+        // 3.Constructor way
+
+        function User3(empId,empName,empSkill){
+            this.empId=1234,
+            this.empName="prathamesh",
+            this.empSkill="js"
+        }
+
+
+        // ***************************************
+
+        // We can update object value
+        const student ={
+            studentId:12327,
+            studentName:"prathamesh"
+        }
+        console.log(student)
+        console.log(student.studentName)
+
+        //We can update
+
+        student.studentName="pratik"
+        console.log(student)
+
+
+        //Avoid duplicate files key if used it will ignore last one
+
+        //key must be unique
+
+        const object ={
+            id:1,
+            productName:"Iphone 18",
+            productName:"Iphone 18 pro",//it will ignore "iphone 18"it will ignore lastone
+            productPrice:'120000',
+        }
+        console.log(object)
+
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoisting</title>
+</head>
+<body>
+
+    <h1>Hoisting in Js</h1>
+    <hr>
+
+    <h1>Var in Hoisted</h1>
+    <hr>
+
+    <script>
+        var a=20
+        console.log(a)
+
+        var x;
+        console.log(x)
+
+        name="Prathamesh"
+        console.log(name)
+        var name;
+    </script>
+
+    <h1>Let and const in Hoisted</h1>
+
+    <h3>let and const are also hoisted but they are in a TDZ(temporal dead zone)</h3>
+    <h4>ie.we can use before declaration otherwise it will throw  an error</h4>
+    <hr>
+
+    <h2>Best practice</h2>
+    <h4>Always  declare the variable at the Top</h4>
+
+    <script>
+
+        // let empId;
+        // console.log(empId)
+
+        // empRole="Mern stack engineer"
+        // console.log(empRole)
+        // let empRole;
+
+        // best practice
+
+        let name="pratham";
+        let age = 21;
+
+        console.log(name);
+        console.log(age);
+        
+    </script>
+
+    <h1>USE Strict</h1>
+
+    <pre>
+        execute js code in a stric mode
+        We can not use variable before decleration
+    </pre>
+
+    <script>
+        "use strict";
+
+        a=20;
+        console.log(a)
+
+        // Interview Question
+
+        var a=10;
+        let b=20;
+        const c=30;
+
+        a=100;
+        b=200;
+
+        console.log(a);
+        console.log(b);
+        console.log(c);
+
+    </script>
+    
+</body>
+</html>

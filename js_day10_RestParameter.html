@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rest Parameter</title>
+</head>
+<body>
+
+    <h1>Rest Parameter</h1>
+    <hr>
+    <script>
+
+        function sum (a=0,b=0,c=0)
+        {
+            console.log(a+b+c)
+        }
+        sum(10,30,50)
+        sum(20,50)
+        sum(80)
+        sum()
+
+        //reverse
+        //what if we pass extra parameters
+        
+        //if we have extra parameters than variable 
+        //js by default ignore extra arguments
+
+        sum(100,200,300,10,20,30)
+
+        //solutiom;
+        //Es-6 feature- Modern js
+
+        //-it is indicate by ...(3 dots)
+        //-reset parameters
+        //-used to handle rest values /parameter
+        //-it return only rest values
+        //-returns a value in array format
+
+        function Addition(x=0,y=0,z=0,...result)
+        {
+            console.log(x+y+z)
+            console.log(result)
+
+        }
+
+        // To add extra number which js ignore
+
+        function Add (x=0,y=o,z=0,...result) {
+            //console.log(result)
+            let sum=0
+            for(let i=0;i<result.length;i++){
+                //console.log (result[i])
+                sum +=Result[i]
+            }
+            console.log(x+y+z+sum)
+        }
+        Add(100,200,500,50,30,10)
+
+
+    </script>
+    
+</body>
+</html>

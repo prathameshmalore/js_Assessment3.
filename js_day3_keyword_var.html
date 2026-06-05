@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOCUMENT</title>
+</head>
+<body>
+
+    <!-- variables -->
+
+    <h1>KEY VARIABLE-VAR</h1>
+    <hr>
+    <h1>VAR-Es5 Feature=old JS(2009)</h1>
+    <hr>
+
+    <script>
+
+        // 1 used to declared variable
+
+        var name="Prathamesh"
+        alert(name)
+             // output will be shown at browser
+
+        // 2 we can declared variable without initilization 
+
+        var empAddress;
+         empAddress="Mangaon"
+        console.log(empAddress)
+
+        // 3 we can redeclared same variable
+
+        var empCTC="10LPA"
+        console.log(empCTC)
+        var empCTC="20LPA"
+        console.log(empCTC)
+
+        // 4 we can update value 
+
+        var empRole="Full Stack Development"
+            empRole="AI Engineer"
+        document.write(empRole)
+
+        // 5 scope
+        // global scope-globally accessible
+
+        var a=100
+        console.log (a)
+        if (true){
+            var a=200
+            console.log(a)
+        }
+        console.log(a)
+
+        // output=100/200/200
+
+        // function scope
+
+        var x=300
+        console.log(x)
+
+        function A() {
+            var x=400
+        console.log(x)
+    }
+    A()
+
+    console.log(x)
+
+    //  output=300/400/300
+
+
+    </script>
+    
+</body>
+</html>

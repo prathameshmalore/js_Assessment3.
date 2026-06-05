@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Looping statement</title>
+</head>
+<body>
+
+      <h1>Looping  statement </h1>
+    <hr>
+    <pre>
+        looping statement- it exceute a same condition multiples time unit it becomes false ie. looping /iterate
+          1. While
+          2. Do-While
+          3. For
+            
+
+            In Arry / Object 
+            forin
+            forof
+            forEach
+            Map
+            <hr>
+    </pre>
+
+    <script>
+
+        //  1. While loop
+        // syntax 
+        // while(condition) {
+        //     block of code
+        // }
+
+        let no=1;
+        while(no<=100){
+            document.write("<h3>HELLO PRATHAMESH WELCOME TO SPEEDUP </h3>"+no)
+            no++;
+            
+        }
+
+
+        let a=1;
+        while (a<=100){
+            document.write(a +" ")
+            a++;
+        }
+        
+        // print even N0. between 1 to 100
+
+        let x=1;
+        let sum = 0
+        while(x<=100){
+            if (x % 2 ==0){
+                document.write(x+" ")
+                sum +=x
+             
+            }
+            x++;
+        }
+        document.write(`<h1> TOTAL SUM IS ${sum}</h1>`)
+
+        // Reverse Number 
+        let y= 50
+        while (y>=0)
+        {
+            document.write("<h1>"+y+"</h1>")
+            y--;
+        }
+
+        // prime no or not 1 - 50
+        let c=1; 
+        let fact=1
+        while(c<=10){
+            fact*=c 
+            c++
+        }
+        document.write(`<h3> ${fact}<h3>`)
+
+
+    </script>
+
+    
+</body>
+</html>

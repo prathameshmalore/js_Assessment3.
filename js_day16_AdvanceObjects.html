@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Array and Object Destruturing</h1>
+    <hr>
+
+    <pre>Used to extract array and object values to a separate variable</pre>
+
+    <script>
+
+        //without Destructruing
+        const obj ={
+            id:1,
+            userName:"prathamesh",
+            userSkill:"react"
+        }
+        console.log(obj.id)
+        console.log(obj.userName)
+        console.log(obj.userSkill)
+
+        //with Destructruing
+
+        const{id,userName,userSkill}=obj
+        //now we want data so we can use
+        console.log(id)
+        console.log(userName)
+        console.log(userSkill)
+
+
+        //Array  Destruturing
+
+        const array=["HTML","CSS","Modern Js"]
+        console.log(array)
+        // console.log(array[0])
+        // console.log(array[1])
+        // console.log(array[2])
+
+        const [skill1,skill2,skill3]=array
+        console.log(skill1)
+        console.log(skill2)
+        console.log(skill3)
+
+    </script>
+
+
+    
+</body>
+</html>

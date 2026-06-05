@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Optional Chaining</h1>
+    <hr>
+
+    <pre>
+        - Es6 feature
+        - used in object to avoid errors
+        - it is indicate by (?.)
+    </pre>
+
+    <script>
+        const obj ={
+            city:"pune",
+
+        }
+        console.log(obj)
+        console.log(obj.city)
+
+        //cannot read properties of undefined (reading `address`)
+        // console.log(obj.details.address)
+
+        const obj2 ={
+            city:"Mumbai",
+            details:{
+                address:"Dadar"
+            }
+        }
+        console.log(obj2.details ?.address)
+    </script>
+
+
+<h1>Nullish Coalescing Operator (??)</h1>
+
+<script>
+    const adhar="7626387743867"
+    const PAN ="324yb98478487b"
+
+    console.log(adhar || PAN);
+    console.log(adhar && PAN);
+</script>
+
+    
+</body>
+</html>

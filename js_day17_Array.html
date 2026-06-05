@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <h1>Array</h1>
+    NPDT
+    -Array is collection of similar or diff type of element stored in []
+    - starts indexing from 0,1,2,3,4....
+    - it is a specific type of object in js
+
+    <script>
+
+        // # Array Literal
+
+        const arr = [10, "HTML", "True", "null", {}]
+
+        const role = ["admin", "user", "manager"]
+
+        console.log(typeof arr)
+
+        // # Creating instance of an array
+
+        const arr2 = new Array("20", "40", "HTML", "null")
+        console.log(arr2)
+        console.log(typeof arr2)
+
+        // # Iterating
+
+        //for loop
+        //while loop
+        //do while
+
+        //modern....
+        //forin
+        //forof
+        //foreach
+        //map
+
+
+        //for loop
+
+        const arr3 = [10, 20, 30, 40, "HTML", "CSS", "React", "null", "true", "false"]
+        console.log(arr3)
+        console.table(arr3)
+        console.log(arr3.length)
+
+        for (let i = 0; i < arr3.length; i++) {
+            console.log(arr3[i])
+        }
+
+        //forin
+        //used to itrate array object
+        //it returns key value
+
+        for (let x in arr3) {
+            console.log(x + ":" + arr3[x])//it will return value with key
+        }
+
+
+        //forof
+        //it return only value
+
+        for (let x of arr3) {
+            console.log(x) //it will return only value
+        }
+
+
+
+
+        //Data Accessed
+
+        const obj4 = [
+            {
+                id: 1,
+                name: "Prathamesh",
+                skills: ["HTML", "CSS", "JavaScript"],
+                address: {
+                    city: "Pune",
+                    state: "Maharashtra"
+                }
+            },
+            {
+                id: 2,
+                name: "Rahul",
+                skills: ["React", "Node.js", "MongoDB"],
+                address: {
+                    city: "Mumbai",
+                    state: "Maharashtra"
+                }
+            },
+           
+        ];
+
+        console.log(obj4);
+
+        console.log(arr4[0].name);
+        // Prathamesh
+
+        console.log(arr4[1].skills[0]);
+        // React
+        
+        console.log(arr4[1].address.city);
+        // Mumbai
+
+
+        //We can update
+
+        const skill =["HTML","Reactjs","Modernjs","tailwind"]
+
+        //if we want to update any value  suppose tailwind
+
+        skill[3]="Node JS"
+        console.log(skill)
+
+
+
+
+
+
+
+
+    </script>
+
+</body>
+
+</html>

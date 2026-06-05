@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Default parameter</title>
+</head>
+<body>
+
+    <h1>Default Parameter</h1>
+     -When we didnt passed enough arguments which are pointing to above parameters
+     -then you will get an error-NaN 
+
+     -Solution
+     -default parameters - passed default value while function declaration
+    <hr>
+
+    <script>
+
+        function sum (a,b,c)
+        {
+            console.log(a+b+c)
+            sum (100,200,300)
+            sum (200, 300)  //200+300+undefined=500 (number)+undefined=NaN
+        }
+
+        function Addition (x,y,z)
+         {
+            console.log(x+y+z)
+         }
+         Addition(100,300,400)
+         Addition(50,20)
+         Addition();
+
+
+         function Mult(a=1,b=1,c=1) {
+         return "Multiplication is" +a*b*c;
+        }
+        console.log(Mult(4,5,3))
+
+
+    </script>
+    
+</body>
+</html>

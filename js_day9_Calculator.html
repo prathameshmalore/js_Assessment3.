@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+<button onclick="cal('+')">Addition</button><br><br>
+<button onclick="cal('-')">Subtraction</button><br><br>
+<button onclick="cal('*')">Multiplication</button><br><br>
+<button onclick="cal('/')">Division</button>
+  
+<script>
+
+    function cal(operator){
+
+        let a = +prompt("Enter first number");
+        let b = +prompt("Enter second number");
+
+        if(operator == "+"){
+            document.write(`Addition is ${a + b}`);
+        }
+    
+        else if(operator == "-"){
+            document.write(`Subtraction is ${a - b}`);
+        }
+    
+        else if(operator == "*"){
+            document.write(`Multiplication is ${a * b}`);
+        }
+    
+        else if(operator == "/"){
+            document.write(`Division is ${a / b}`);
+        }
+
+        }
+
+</script>
+       
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Methods & Properties</h1>
+    <hr>
+
+    1.length
+
+    2.push/pop
+
+    3.unshift/shift
+
+    4.slice/splice
+
+    5.indexof/lastindexof
+
+
+    <script>
+
+        //3 points to remember for each method
+        //*purpose of method
+        //*is it modified original array or not?
+        //*What it Returns?
+
+        // 1.length
+
+        const arr=["HTML","CSS","Js","React","Tailwind"]
+
+        console.log(arr)
+        console.log(arr.length)
+
+        //  2.push/pop
+
+        //push-used to add element to the last index of an array
+
+        const arr2=["HTML","CSS","Js","React","Tailwind"]
+        arr2.push("GenAI")
+        console.log(arr2.push("Devops"))
+        console.log(arr2)
+
+        //pop- used to remove element to the last index of an array
+        //pop- will show remove element means which element is left in the last
+
+        arr2.pop()
+        arr2.pop()
+        arr2.pop()
+    
+        console.log(arr2.pop())//remove element
+
+        // 3.unshift/shift
+        // unshift- used to add element to the starting index of an array
+
+        const arr3=["HTML","CSS","Js","React","Tailwind"]
+
+        arr3.unshift("express")
+        console.log(arr3)
+
+
+        //shift- used to remove element to the starting index of an array
+
+        arr3.shift()
+        arr3.shift()
+        console.log(arr3.shift())
+
+
+        //4.slice/splice
+
+        // slice 
+        //-piece of data
+        //-used to exrtract data from an array
+        //-doesnt modify original
+        //-returns new array
+
+        //syntax slice(start,index(last index ignore))
+
+
+        const array=[10,20,30,40,50,100,200,4000]
+        console.log(array)
+
+        console.log(array.slice(0,5))
+        console.log(array.slice(4,10))
+
+        //we can also give (-ve index)
+        console.log(array.slice(-1,-5))//[]
+        console.log(array.slice(-5,-4))//40
+
+        console.log(array.slice(5))//[]
+
+
+        //splice
+        //- used to add or remove multiplr element from a given array
+        //- modified original array
+        //- syntax splice(start,length)
+
+        const arra=[10,20,30,40,50,100,200,4000]
+        console.log(arra)
+
+        array.splice(0,4)
+
+        arra.splice(1,5)
+
+
+    </script>
+
+    
+</body>
+</html>

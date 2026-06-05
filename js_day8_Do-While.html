@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Do-while</title>
+</head>
+<body>
+
+    <h1>Do-while</h1>
+    <hr>
+    <pre>
+        it execute atleast one time 
+        check condition after running code
+    </pre>
+    <hr>
+
+    <script>
+
+        // Syntax
+        // do{
+        //     block of code
+        // }while (condition )
+
+        //print 1-100
+        let j=1;
+        let sum=0
+        do{
+            document.write(`${j}\n`)
+            sum+=j
+            j++
+
+        }while(j<=100)
+        document.write(`<h1> ${sum}</h1>`)
+
+
+        let a=1;
+        let sum2=0
+        do{
+            if (a%2!==0){
+                document.write(`<h1>${a}</h>`)
+                    sum2+=a
+                }
+                a++
+        } while(p<=50)
+        document.write(`sum is`+sum2)
+
+
+        //Nested-----
+        let q=1;
+        while(q<=10){
+            document.write(`<h2> ${q}</h2>`)
+            
+            // Nested while loop
+            let r=1;
+            while(r<=10){
+                document.write(`<p> ${r*q}</p>`)
+                r++
+            }
+                q++
+        }
+    </script>
+
+    
+</body>
+</html>

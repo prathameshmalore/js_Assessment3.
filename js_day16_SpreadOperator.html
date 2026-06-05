@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Rest opereator & Spread Opereator</h1>
+    <hr>
+
+     1. Rest Operator
+     - It is indicated by(...)
+     - It is a modern js feature
+     - It is used to return rest value in an array format
+
+     <script>
+        const object ={
+            id:1,
+            skill:"HTML",
+            userAddress:"pune",
+            UserCTC:"20 LPA",
+            userPhone:'1234567890',
+
+            // const{id,skill,...result}=object,
+
+            // console.log(id)
+            // console.log(skill)
+            // console.log(...result)
+
+        }
+     </script>
+     <hr>
+
+     <h1> Spread Opereator</h1>
+     <hr>
+     - Es6 feature
+     - indicate by(...)
+     - used to merge || copy array and object || extract array values
+
+     spread array is mostly used to mearge the array object copy one object into another 
+
+     <script>
+        const frontend= ["HTML","CSS"]
+        const Backend= ["Node","Mango DB"]
+        const skill=[...frontend,...Backend];
+        console.log(skill)
+     </script>
+
+
+    
+</body>
+</html>

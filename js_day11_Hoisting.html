@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Function are Hoisted</h1>
+
+    <script>
+
+    //normal function are hoisted
+    A()
+    function A()
+    {
+        console.log("Hello Normal Function...")
+    }
+
+    // -Other function are not hoisted 
+
+    // 1.
+    demo1()
+    let demo1=function demo()
+    {
+        console.log("Hello variable expression...")
+    }
+    //Uncaught ReferenceError: Cannot access 'demo1' before initialization
+
+    // 2.
+    let demo2=()=> {
+        console.log("Hello arrow function")
+    }
+    demo2()
+
+    </script>
+
+
+
+    
+</body>
+</html>

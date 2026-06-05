@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <h1>Section A: Output-Based Questions </h1>
+    <hr>
+
+    <script>
+
+        //1. What will be the output?
+
+        let arr = [10, 20, 30];
+        console.log(arr[1]);//20
+
+        // 2. What will be the output?
+
+        let num = 15;
+
+        if (num > 10) {
+            console.log("A");
+        } else {
+            console.log("B");
+        }
+
+        //ans:A
+
+        //3. What will be the output?
+
+        for (let i = 1; i <= 3; i++) {
+            console.log(i);
+        }
+
+        //Ans:1,2
+
+        //4. What will be the output?
+
+        let obj = {
+            name: "Pratik",
+            age: 24
+        };
+
+        console.log(obj.name);//Pratik
+
+        //  5. What will be the output?
+
+        function greet() {
+            return "Hello";
+        }
+
+        console.log(greet());//Hello
+
+
+        //  6. What will be the output?
+
+        let arr1 = [5, 10, 15];
+
+        for (let i = 0; i < arr.length; i++) {
+            console.log(arr[i]);
+        }
+        //Ans:5,10,15
+
+        //  7. What will be the output?
+
+        let a = 10;
+        let b = 20;
+
+        if (a > b) {
+            console.log("A");
+        } else {
+            console.log("B");
+        }
+
+        //Ans:B
+
+        // 8. What will be the output?
+
+        function add(a, b) {
+            return a + b;
+        }
+
+        console.log(add(5, 3));//8
+
+        //  9. What will be the output?
+
+
+        let arr2 = [1, 2, 3];
+
+        arr.push(4);
+
+        console.log(arr);//[1,2,3,4]
+
+
+
+        // ### 10. What will be the output?
+        let student = {
+            name: "John",
+            marks: 80
+        };
+
+        student.marks = 90;
+
+        console.log(student.marks);//90
+
+
+        // ### 11. What will be the output?
+        for (let i = 5; i >= 1; i--) {
+            console.log(i);//5,4,3,2,1
+        }
+
+
+
+        // ### 12. What will be the output?
+        function check(num) {
+            if (num % 2 === 0) {
+                return "Even";
+            }
+            return "Odd";
+        }
+
+        console.log(check(7));//odd
+
+
+
+        // ### 13. What will be the output?
+        let fruits = ["Apple", "Banana"];
+
+        console.log(fruits.length);//2
+
+
+        // ### 14. What will be the output?
+
+
+        let user = {
+            name: "Rahul"
+        };
+
+        console.log(user.age);//undefined
+
+
+
+        // ### 15. What will be the output?
+        let sum = 0;
+
+        for (let i = 1; i <= 5; i++) {
+            sum += i;
+        }
+
+        console.log(sum);//15
+
+
+
+        // ## 1. What will be the output?
+        console.log(10 + 20);//30
+
+        // ## 2. What will be the output
+        console.log("10" + 20) //1020
+
+        // ## 3. What will be the output?
+        console.log("10" - 5);//5
+
+        // ## 4. What will be the output?
+        console.log(10 + true);//11
+
+        // ## 5. What will be the output?
+        console.log(10 + false);//10
+
+        // ## 6. What will be the output?
+        console.log(typeof 100);//Number
+
+        // ## 7. What will be the output?
+        console.log(typeof "Hello");//String
+
+        // ## 8. What will be the output?
+        console.log(typeof true);//Boolean
+
+        // ## 9. What will be the output?
+        console.log(typeof undefined);// undefined
+
+        // ## 10. What will be the output?
+        console.log(typeof null);//object
+
+        // ## 11. What will be the output?
+        console.log(10 == "10");//true
+
+        // ## 12. What will be the output?
+        console.log(10 === "10");//false
+
+        // ## 13. What will be the output?
+        console.log(5 != "5");//false
+
+
+        // ## 14. What will be the output?
+        console.log(5 !== "5");//True
+
+
+        // ## 15. What will be the output?
+        console.log(10 > 5 && 20 > 15);//true
+
+        // ## 16. What will be the output?
+        console.log(10 > 15 || 20 > 15);//true
+
+        // 17. What will be the output?
+        console.log(!(10 > 5));//false
+
+        // ## 18. What will be the output?
+        let x = 10;
+
+        console.log(x++);//10
+        console.log(x);//11
+
+        // ## 18. What will be the output?
+        let X = 10;
+
+        console.log(++X);//11
+        console.log(X);//11
+
+
+        // ## 20. What will be the output?
+        let A = 10;
+
+        A += 5;
+
+        console.log(A);//15
+
+        // ## 21. What will be the output?
+        let arr3 = [10, 20, 30];
+
+        console.log(arr[1]);//20
+
+        // ## 22. What will be the output?
+        let arra = [1, 2, 3];
+
+        arra.push(4);
+
+        console.log(arra);//[1,2,3,4]
+
+        // ## 23. What will be the output?
+        let arr4 = [1, 2, 3];
+
+        arr4.pop();
+
+        console.log(arr4);//[1,2]
+
+        // ## 24. What will be the output?
+        let arr6 = [10, 20, 30];
+
+        console.log(arr6.length);//3
+
+        // ## 25. What will be the output?
+        let arr7 = [5, 10, 15];
+
+        for (let i = 0; i < arr7.length; i++) {
+            console.log(arr7[i]); //5,10,15
+        }
+
+        // ## 26. What will be the output?
+        let student1 = {
+            name: "Rahul",
+            age: 24
+        };
+
+        console.log(student1.name);//Rahul
+
+        // ## 27. What will be the output?
+        let user1 = {
+            city: "Pune"
+        };
+
+        user1.city = "Mumbai";
+
+        console.log(user1.city);//"Mumbai".
+
+
+        // ## 28. What will be the output?
+        let emp = {
+            name: "John"
+        };
+
+        console.log(emp.salary);//undefined
+
+        // ## 29. What will be the output?
+        let obje = {
+            name: "Amit"
+        };
+
+        obje.age = 25;
+
+        console.log(obje);//{name:'Amit',age:25}
+
+        // ## 30. What will be the output?
+        let product = {
+            name: "Laptop",
+            price: 50000
+        };
+
+        delete product.price;
+
+        console.log(product);// name:"Laptop"
+
+        // ## 31. What will be the output?
+        let age = 20;
+
+        if (age >= 18) {
+            console.log("Eligible");
+        }
+        else {
+            console.log("Not Eligible");
+        }
+        //Ans:Eligible
+
+        // ## 32. What will be the output?
+        let numb = 7;
+
+        if (numb % 2 === 0) {
+            console.log("Even");
+        }
+        else {
+            console.log("Odd");
+        }
+        //Ans:Odd
+
+        // ## 33. What will be the output?
+        let marks = 85;
+
+        if (marks >= 90) {
+            console.log("A");
+        }
+        else if (marks >= 75) {
+            console.log("B");
+        }
+        else {
+            console.log("C");
+        }
+        //Ans:B
+
+        //  ## 34. What will be the output?
+        let value = "";
+
+        if (value) {
+            console.log("True");
+        }
+        else {
+            console.log("False");
+        }
+        //Ans:false
+
+        //  ## 35. What will be the output?
+        let num1 = 0;
+
+        if (num1) {
+            console.log("Yes");
+        }
+        else {
+            console.log("No");
+        }
+        //Ans:NO
+
+
+        //  ## 36. What will be the output?
+        for (let i = 1; i <= 3; i++) {
+            console.log(i); //1,2,3
+        }
+
+
+        // ## 37. What will be the output?
+        for (let i = 3; i >= 1; i--) {
+            console.log(i); //3,2,1
+        }
+
+        // ## 38. What will be the output?
+        let sum1 = 0;
+
+        for (let i = 1; i <= 5; i++) {
+            sum1 += i;
+        }
+
+        console.log(sum1);//15
+
+        // ## 39. What will be the output?
+        let i = 1;
+
+        while (i <= 3) {
+            console.log(i);
+            i++;
+        }
+        //Ans:1,2,3
+
+        // ## 40. What will be the output?
+        for (let i = 1; i <= 5; i++) {
+
+            if (i === 3) {
+                break;
+            }
+
+            console.log(i);//
+        }
+
+
+
+        // # Functions
+
+        // ## 41. What will be the output?
+        function greet() {
+            return "Hello";
+        }
+
+        console.log(greet());//hello
+
+        // 42. What will be the output?
+        function add(a, b) {
+            return a + b;
+        }
+
+        console.log(add(10, 20));//30
+
+        // 43. What will be the output?
+        function test() {
+            console.log("JavaScript"); //JavaScript.
+        }
+
+        test();
+
+        // ## 44. What will be the output?
+        function square(num) {
+            return num * num;
+        }
+
+        console.log(square(5));//25
+
+        // ## 45. What will be the output?
+        function check(num) {
+
+            if (num > 0) {
+                return "Positive";
+            }
+
+            return "Negative";
+        }
+
+        console.log(check(-10));//Negative
+
+        // # Mixed Interview Style
+
+        // ## 46. What will be the output?
+        console.log([] == false);//true
+
+        // ## 47. What will be the output?
+        console.log("5" * 2);//10
+
+        // 48. What will be the output?
+        console.log("5" + 2);//52
+
+
+        // ## 49. What will be the output?
+        console.log(Boolean(" "));//true
+
+        // ## 50. What will be the output?
+        console.log(Boolean(""));//False
+
+
+        // # Section B: Coding Questions
+
+        // ### 16. Write a function to find the square of a number.
+
+        function square(number) {
+            return number * number;
+        }
+        console.log(square(55));//3025
+
+        // 17. Write a function to check whether a number is Even or Odd.
+
+        function EvenOdd(num) {
+            if (num % 2 === 0) {
+                return "Even";
+            }
+            return "odd";
+
+        }
+        console.log(EvenOdd(1));
+        console.log(EvenOdd(2));
+
+
+
+        // 18. Write a program to print numbers from 1 to 50 using a loop.
+        for (let i = 1; i <= 50; i++) {
+            console.log(i);
+        }
+
+        // 19. Write a program to print numbers from 50 to 1 using a loop.
+        for (let i = 50; i >= 1; i--) {
+            console.log(i);
+        }
+
+        // 20. Write a function that returns the largest of two numbers.
+        function Number(a, b) {
+            return a > b ? a : b;
+        }
+        console.log(Number(30, 19))//30
+
+
+
+        // 21. Write a function that returns the largest of three numbers.
+        function Number1(a, b, c) {
+            if (a >= b && a >= c) {
+                return a;
+            } else if (b >= a && b >= c) {
+                return b;
+            } else {
+                return c;
+            }
+        }
+        console.log(Number1(100, 200, 8000)); // 8000
+
+        // 22. Create an array of 5 student names and print all names using a loop.
+        const students = ["prathamesh", "Pratik", "sharad", "ishwar", "manish"];
+
+        for (let i = 0; i < students.length; i++) {
+            console.log(students[i]); //prathamesh,Pratik, sharad, ishwar, manish
+        }
+
+
+
+        // 23. Find the sum of all elements in the following array:
+        let array = [10, 20, 30, 40, 50];
+
+        let summ = 0;
+
+        for (let i = 0; i < array.length; i++) {
+            summ += array[i];
+        }
+
+        console.log(summ);//150
+
+
+
+        // 24. Find the largest number from an array.
+
+        let array1 = [45, 78, 12, 99, 34];
+
+        let large = arr[0];
+
+        for (let i = 1; i < arr.length; i++) {
+            if (array1[i] > large) {
+                large = array1[i];
+            }
+        }
+
+        console.log("Largest number:", large);//99
+
+
+        // 25. Find the smallest number from an array.
+
+        let array2 = [45, 78, 12, 99, 34];
+
+        let smallest = array2[0];
+
+        for (let i = 1; i < array2.length; i++) {
+            if (array2[i] < smallest) {
+                smallest = array2[i];
+            }
+        }
+
+        console.log("Smallest number:", smallest);
+
+
+
+        // 26. Count how many even numbers are present in the array.
+        let arr5 = [2, 5, 8, 11, 14, 17, 20];
+
+        let count = 0;
+
+        for (let i = 0; i < arr.length; i++) {
+            if (arr5[i] % 2 === 0) {
+                count++;
+            }
+        }
+
+        console.log(" Even elements:", count);
+
+
+        // 27. Create an object for a student containing:
+        let student2 = {
+            name: "Prathamesh",
+            age: 22,
+            course: "Full Stack Development",
+            city: "Mumbai"
+        };
+
+        console.log(student);
+
+
+        // 28. Create an array of employee objects and print only employee names.
+
+        // 29. Write a function to count vowels in a string.
+
+        // 30. Mini Problem Statement
+        let products = [
+            { name: "Laptop", price: 50000 },
+            { name: "Mobile", price: 20000 },
+            { name: "Mouse", price: 500 }
+        ];
+
+        for (let i = 0; i < products.length; i++) {
+            console.log(products[i].name, "-", products[i].price);
+        }
+
+
+
+
+        // # Bonus Challenge
+
+        // ### 31. Create a Student Result System
+        let mark = [78, 85, 45, 90, 67];
+
+        let total = 0;
+        let passed = 0;
+        let failed = 0;
+        let high= marks[0];
+        let lowest = marks[0];
+
+        // Loop through the array
+        for (let i = 0; i < mark.length; i++) {
+            total += mark[i];
+
+            if (mark[i] >= 35) {
+                passed++;
+            } else {
+                failed++;
+            }
+
+            if (mark[i] > high) {
+                high = marks[i];
+            }
+
+            if (mark[i] < lowest) {
+                lowest = mark[i];
+            }
+        }
+
+        let average = total / mark.length;
+
+        console.log("Total Marks:", total);//365
+        console.log("Average Marks:", average);//73
+        console.log("Passed Students:", passed);//5
+        console.log("Failed Students:", failed);//0
+        console.log("Highest Marks:", high);//90
+        console.log("Lowest Marks:", lowest);//45
+
+
+    </script>
+
+</body>
+
+</html>

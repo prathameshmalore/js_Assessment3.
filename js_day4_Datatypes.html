@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data types</title>
+</head>
+<body>
+
+    <h1>Data Types in Js</h1>
+
+    <pre>
+
+        1 - primitive Deta types(PDT)
+
+        In Java Script
+
+        1.number - a=20/a=20.5
+        2.string - stored in " " OR ' '
+        3.boolean - true /false
+        4.null - 
+        5.symbol - 
+        6.bigint - Large integer
+        7.Undefined
+
+         2 - Nonprimitive Deta types(NPDT)
+
+            user defined data types
+            derived from PDT
+
+        In Java Script
+
+        1.Array
+        2.Object
+        3.Function
+
+    </pre>
+
+    <script>
+
+        // Number data type
+
+        let age =20;
+        alert (age);
+
+        // typeof - is a operator in Js  to check data types of that specific variable
+        // eg.
+
+        console.log(typeof age)
+
+        //  2.string 
+        // collection of characters
+        // - stored in " " OR ' '
+
+        let name ="prathamesh"
+        let a='x'
+        console.log(name)
+        console.log(a)
+
+        console.log(typeof name)
+        console.log(typeof a)
+
+
+
+        //  3.boolean - true /false
+
+        let iseligible = true;
+        console.log(iseligible)
+
+        console.log(typeof iseligible)
+
+        //   4. Undefined
+        // when we are trying to access unitialized variable
+
+        let empRole;
+        console.log(empRole);
+
+        console.log(typeof empRole);
+
+        //   5.null
+        // Nothing bt like empty
+
+        let empAddress=null;
+        console.log(empAddress);
+
+        console.log(typeof empAddress);
+
+        // 6.symbol
+        // called symbol function and value must be unique 
+        // use to create unique value
+
+        let p=20;
+        let q=20;
+
+        console.log(symbol(p)==symbol(q));  //false
+        // ...../because symbol have unique value
+
+
+        // ****************************************
+
+        //  1.Array
+        // Is a collection of similar or diff types of data types
+        // stored in a []
+        // By default Arry is a object in a Js
+
+        const arr=[100,"React",true,[],null,{id:1}]
+        console.log(arr);
+
+        console.log(typeof arr);
+
+
+        // 2.Object
+
+        // used to store large amount of data in a key value pair 
+        // stored in {}
+        // eg. {id:1}
+
+        const obj ={
+            empId:1,
+            empName:"prathamesh",
+            empRole:"Developer"
+        }
+
+        console.log(obj)
+        console.log(typeof obj)
+
+
+    </script>
+    
+</body>
+</html>
